@@ -27,6 +27,8 @@ Quelques semaines avant la course, j'apprends qu'on pourra la faire en groupe, �
 
 {{< myiframe "./leaflet/oso2026.html" >}}
 
+Par ailleurs la pression est vraiment au minimum: au départ j'ai déjà 100 km sur la semaine, donc si j'en fais 30, je suis à 130 et c'est nickel. Chaque kilomètre est du bonus.
+
 ## La course
 
 ### 1. Olne → Banneux
@@ -50,7 +52,9 @@ Peu après le ravitaillement de Banneux (KM 24), je suis un peu devant et m'arr�
 
 Puis je pense que ce n'est pas si grave, qu'on terminera à deux, ce sera déjà très bien. Comme d'habitude j'essaie de discuter de tout et de rien, pour passer le temps. Désolé d'ailleurs si j'ai raconté n'importe quoi.
 
-On continue donc à deux, ça monte et ça descend comme on s'en doute. Je me dis que ce sera cool d'être à Spa car il ne faudra "que revenir à Olne", et que rien ne pourra nous arriver une fois là. Suivant la stratégie du départ, je ne regarde pas le montre, ainsi je n'ai aucune idée du nombre de KM parcourus.
+On continue donc à deux, ça monte et ça descend comme on s'en doute. Je me dis que ce sera cool d'être à Spa car il ne faudra "que revenir à Olne", et que rien ne pourra nous arriver une fois là. Suivant la stratégie du départ, je ne regarde pas le montre, ainsi je n'ai aucune idée du nombre de KM parcourus. En fait si, je la regarde de temps en temps, pour faire des captures d'écran comme celle-ci.
+
+{{< figure src="./images/garmin01.png" alt="Après 30 km de course, 1100 m de D⁺." caption="Après 30 km de course, 1100 m de D⁺." class="blog-figure" >}}
 
 Avant d'arriver sur la route qui va de Spa à Theux, on a une assez longue descente, un peu technique mais ça va. Je me laisse aller, avec l'idée d'attendre Fred au croisement avec la route (`KM 32`). J'attends un peu, sûr qu'il va arriver, et quand il me rejoint, il me dit que ça ne va pas aller. J'essaie de le convaincre d'aller jusque Spa et que là, on discutera. Les prochains KM sont silencieux, dans les bois près de Spa, et on arrive finalement au ravitaillement. Là malheureusement, pas moyen de revenir en arrière, et abandon de Fred.
 
@@ -75,6 +79,8 @@ C'est Olivier, un pote avec qui j'ai déjà fait des joggings, mais curieusement
 
 Pourtant je n'ai aucune douleur en particulier, pas mal au ventre, mais dans ma tête je suis un peu un imposteur qui ne devrait pas être là.
 
+{{< figure src="./images/garmin02.png" alt="Après 60 km de course..." caption="Après 60 km de course..." class="blog-figure" >}}
+
 Les kilomètres qui suivent, jusque l'arrivée en fait, on les fera ensemble. Je lance une discussion sur Majorque, ça nous fait passer sans qu'on s'en rende compte, une descente dans un ruisseau, le _Rau du Fond des Trois Bois_, un truc pour lequel on m'avait prévenu avant la course.
 
 Un peu plus loin on traverse la route de la vallée (la `N61`) et comme souvent je me dit:
@@ -91,7 +97,9 @@ Il y a un ravitaillement plus très loin, on va pouvoir manger un bout avant le 
 
 J'attends Oli vu que ça n'aurait pas de sens de finir seul. Ça monte encore, merci les bâtons, dès que ça descend on retrottine, peut-être en pensant qu'on est encore dans les temps pour finir avant le coucher du soleil, ce qui déjà un accomplissement en soi.
 
-On discute en rigolant avec quelques gars, en parlant d'un raccourcis qu'on pourrait prendre pour arriver plus vite, ce qui serait totalement débil après 70 km.
+On discute en rigolant avec quelques gars, en parlant d'un raccourcis qu'on pourrait prendre pour arriver plus vite, ce qui serait totalement débile après 70 km.
+
+{{< figure src="./images/garmin03.png" alt="Après 70 km de course, on dépasse les 2500 m de D⁺." caption="Après 70 km de course, on dépasse les 2500 m de D⁺." class="blog-figure" >}}
 
 Nous voici à Olne, on avance bien et Olivier, en voyant qu'il y a un gars derrière nous qui essaie de nous reprendre, propose qu'on accélère! Ce qu'on fait évidemment, et c'est là qu'il me sort:
 > Vu notre vitesse, on n'avait sûrement pas tout donné pendant la course!
@@ -104,7 +112,17 @@ Ce qui était sans doute vrai. On est finalement finishers, ça fait plaisir de 
 2. Récupérer le sweat finisher.
 3. Indiquer à ma compagne comment venir me chercher (dur sur).
 
-S'il y a bien une partie du corps qui a souffert, ce sont les gros orteils, bien détruits par la répétitions des impacts dans la chaussure. Ce qui me fait penser que, peut-être, les Salomons Speed Cross ne constituent pas le meilleur choix pour moi. 
+S'il y a bien une partie du corps qui a souffert, ce sont les gros orteils, bien détruits par la répétitions des impacts dans la chaussure. Ce qui me fait penser que, peut-être, les _Salomon Speed Cross_ ne constituent pas le meilleur choix pour moi. 
+
+
+{{< figure src="./images/pieds.JPG" alt="Point sensible, les gros orteils." caption="Point sensible, les gros orteils." class="blog-figure" >}}
+
+Contrairement à l'édition 2021, ici je ne me dis pas que je ne vais pas la refaire: peut-être (déjà) en 2027, ça dépendra un peu comment se déroulent les prochains mois.
+
+Petit record personnel: sans doute ma plus grosse semaine depuis que je cours avec quasi 170 km. 
+
+
+{{< figure src="./images/garmin04.png" alt="Une semaine bien chargée." caption="170 km: une semaine bien chargée." class="blog-figure" >}}
 
 
 
