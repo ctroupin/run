@@ -42,6 +42,8 @@ donc malgré tout je sais plus ou moins où on en est. Contrairement à une cour
 
 On arrive finalement sur la Vesdre, qu'il faudra à un moment ou à une autre traverser, puis on remonte dans les bois, on est près de Trooz. Enfin, à Fraipont, on traverse la Vesdre (via un pont hein, pas dans l'eau) et on remonte dans les bois. Il fait vraiment caillant à Fraipont.
 
+{{< figure src="./images/sharloOSO.JPG" alt="Avec le dossard 642, rien ne peut m'arriver!." caption="Avec le dossard 642, rien ne peut m'arriver!" class="blog-figure" >}}
+
 La montée est longue et on ne parle pas beaucoup. J'essaie de lancer des discussions sur tout et rien, parfois ça marche, parfois moins. On arrive au ravitaillement de Banneux. Environ 19 km de parcourus, j'imagine en un peu plus de 2 heures.
 
 ## 2. Banneux - Spa
