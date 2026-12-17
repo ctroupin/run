@@ -116,7 +116,6 @@ Ce qui était sans doute vrai. On est finalement finishers, ça fait plaisir de 
 
 S'il y a bien une partie du corps qui a souffert, ce sont les gros orteils, bien détruits par la répétitions des impacts dans la chaussure. Ce qui me fait penser que, peut-être, les _Salomon Speed Cross_ ne constituent pas le meilleur choix pour moi. 
 
-
 {{< figure src="./images/pieds.JPG" alt="Point sensible, les gros orteils." caption="Point sensible, les gros orteils." class="blog-figure" >}}
 
 Contrairement à l'édition 2021, ici je ne me dis pas que je ne vais pas la refaire: peut-être (déjà) en 2027, ça dépendra un peu comment se déroulent les prochains mois.
