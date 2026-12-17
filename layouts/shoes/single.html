@@ -1,0 +1,25 @@
+{{ define "main" }}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<article class="shoe">
+  <h1>{{ .Title }}</h1>
+
+  <div class="shoe-top">
+    {{ with .Resources.GetMatch "cover.jpg" }}
+      {{ $img := .Resize "600x" }}
+      <img class="shoe-cover" src="{{ $img.RelPermalink }}" alt="{{ $.Title }}" width="{{ $img.Width }}" height="{{ $img.Height }}">
+    {{ end }}
+
+    <ul class="shoe-info">
+      <li><i class="fa-solid fa-shoe-prints fa-fw"></i> <strong>Brand:</strong> {{ .Params.brand }}</li>
+      <li><i class="fa-solid fa-tag fa-fw"></i> <strong>Price:</strong> {{ .Params.price }} €</li>
+      <li><i class="fa-solid fa-weight-hanging fa-fw"></i> <strong>Weight:</strong> {{ .Params.weight_g }} g</li>
+      <li><i class="fa-regular fa-calendar fa-fw"></i> <strong>Date:</strong> {{ .Date.Format "2 January 2006" }}</li>
+    </ul>
+  </div>
+
+  <div class="article-post">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}
