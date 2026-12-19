@@ -16,7 +16,7 @@ Vraiment pas évident à raconter comme course! Surtout quand je pense avoir ré
 
 ## L'avant-course
 
-Pour une fois je m'étais inscrit à l'avance, au mois de juillet je pense, probablement suite à une discussion avec des Canariens au sujet des prix de leurs courses (i.e. trop chères) par rapport aux notres. Me voilà donc sur la liste des partants, avec une motivation nulle. Ce qui ne veut pas dire que je ne voulais pas courir, mais qu'il n'y avait pas vraiment d'objectif de temps ou autre, sachant que le parcours, je me trouve plutôt bof...
+Pour une fois je m'étais inscrit à l'avance, au mois de juillet je pense, probablement suite à une discussion avec des Canariens au sujet des prix de leurs courses (i.e. trop chères) par rapport aux nôtres. Me voilà donc sur la liste des partants, avec une motivation nulle. Ce qui ne veut pas dire que je ne voulais pas courir, mais qu'il n'y avait pas vraiment d'objectif de temps ou autre, sachant que le parcours, je me trouve plutôt bof...
 
 Au niveau des entrainements, absolument rien à signaler:
 - pas de sorties longues, en dehors des quelques unes faites pour le Marathon d'Anvers, mais c'était déjà 5 semaines auparavant.
@@ -42,7 +42,7 @@ donc malgré tout je sais plus ou moins où on en est. Contrairement à une cour
 
 On arrive finalement sur la Vesdre, qu'il faudra à un moment ou à une autre traverser, puis on remonte dans les bois, on est près de Trooz. Enfin, à Fraipont, on traverse la Vesdre (via un pont hein, pas dans l'eau) et on remonte dans les bois. Il fait vraiment caillant à Fraipont.
 
-{{< figure src="./images/sharloOSO.JPG" alt="Avec le dossard 642, rien ne peut m'arriver!." caption="Avec le dossard 642, rien ne peut m'arriver!" class="blog-figure" >}}
+{{< figure src="./images/sharloOSO.JPG" alt="Avec le dossard 642, rien ne peut m'arriver!" caption="Avec le dossard 642, rien ne peut m'arriver!" class="blog-figure" >}}
 
 La montée est longue et on ne parle pas beaucoup. J'essaie de lancer des discussions sur tout et rien, parfois ça marche, parfois moins. On arrive au ravitaillement de Banneux. Environ 19 km de parcourus, j'imagine en un peu plus de 2 heures.
 
@@ -121,7 +121,6 @@ S'il y a bien une partie du corps qui a souffert, ce sont les gros orteils, bien
 Contrairement à l'édition 2021, ici je ne me dis pas que je ne vais pas la refaire: peut-être (déjà) en 2027, ça dépendra un peu comment se déroulent les prochains mois.
 
 Petit record personnel: sans doute ma plus grosse semaine depuis que je cours avec quasi 170 km. 
-
 
 {{< figure src="./images/garmin04.png" alt="Une semaine bien chargée." caption="170 km: une semaine bien chargée." class="blog-figure" >}}
 
