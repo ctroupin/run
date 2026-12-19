@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Ptit trail vers Banyalbufar"
 publishdate: 2013-07-25
 location: Banyalbufar 
 tags: ["Spain", "Mallorca", "Banyalbufar"]
