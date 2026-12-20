@@ -15,8 +15,7 @@ Dans cet article je vais encore raconter une histoire de trail. Car il se passe 
 
 Il y a quelques mois je me suis fait avoir: je devais passer une semaine aux Canaries, et justement ce weekend-là il y a un trail. Évidemment trop tard pour m’inscrire (ici on ne rigole pas avec ça, comme vous le verrez dans la suite). Donc je me promets que ça n’arrivera plus. __Solution:__ anticiper et avoir un calendrier des courses. _Checked_.
 
-Mi-décembre, de nouveau quelques jours aux Canaries, mercredi, le jour avant de décoller, ma copine me dit: “je viens de lire sur facebook qu’il y a un trail ce samedi dans mon village.” WTF. OK, 2 jours avant la course, peut-être en la jouant finement, il y a peut-être moyen de taper l’incrust’, même si la date limite d’inscription est passée.
-
+Mi-décembre, de nouveau quelques jours aux Canaries, mercredi, le jour avant de décoller, ma copine me dit: “je viens de lire sur Facebook qu’il y a un trail ce samedi dans mon village.” WTF. OK, 2 jours avant la course, peut-être en la jouant finement, il y a peut-être moyen de taper l’incrust’, même si la date limite d’inscription est passée.
 
 {{< figure src="./images/ragecomic_trail.png" alt="Petite réalisation personnelle à partir du Rage Comics maker: http://ragemaker.net/." caption="Petite réalisation personnelle à partir du Rage Comics maker: http://ragemaker.net/." class="blog-figure" >}}
 
