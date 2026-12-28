@@ -1,8 +1,9 @@
 ---
-title: "10 conseils pour courir le jogging de Verviers en moins d’une heure?"
+title: "10 conseils pour courir le jogging de Verviers en moins d’une heure!"
 publishdate: 2022-08-16
 location: Verviers
 comments: false
+tags: ["Verviers", "Training"]
 summary: "Après pas mal d'années comme coureur, j'ai essayer de répondre à la question: comment courir le Jogging de Verviers en moins d'une heure?"
 ---
 
@@ -10,7 +11,7 @@ Hier on discutait de ça et puis je me suis dit: ça fait longtemps que je n’a
 
 ## Contexte
 
-Alors voilà j’aime toujours bien donner un peu de contexte avant d’entrer dans le cœur du sujet. Ici je dois juste dire que je ne suis pas entraîneur, ni coach ni rien de cela (même si j’ai fait des formations officielles etc). Je ne suis même pas non plus un participant assidu au jogging de Verviers (5-6 participations, il faudra que je compte). D’un autre côté j’ai foiré assez de trucs pour pouvoir en parler, et essayer d’en sortir quelques conseils pertinents.
+J’aime toujours bien donner un peu de contexte avant d’entrer dans le cœur du sujet. Ici je dois juste dire que je ne suis pas entraîneur, ni coach ni rien de cela (même si j’ai fait des formations officielles etc). Je ne suis même pas non plus un participant assidu au jogging de Verviers (5-6 participations, il faudra que je compte). D’un autre côté j’ai foiré assez de trucs pour pouvoir en parler, et essayer d’en sortir quelques conseils pertinents.
 Le jogging…
 
 Le jogging de Verviers, appelé parfois _Championnats du monde de Verviers_, est une simple course. Le truc c’est qu’elle est organisée dans une ville de taille moyenne, Verviers, 60000 habitants si je n’invente pas trop, donc c’est assez grand pour qu’il y ait du monde, et assez petit pour que tout le monde se connaisse plus ou moins. Il y a le:
@@ -86,7 +87,7 @@ En 2022 il y avait 320 coureurs avec un temps inférieur ou égal à une heure, 
 
 ## 10. Prendre du plaisir
 
-Voilà j’ai voulu faire le malin en disant que j’allais mettre 10 conseils alors que je n’avais aucune idée de ce que j’allais écrire, donc il faut bien meubler.
+Voilà, j’ai voulu faire le malin en disant que j’allais mettre 10 conseils alors que je n’avais aucune idée de ce que j’allais écrire, donc il faut bien meubler.
 
 Le jogging reste une fête donc autant s’y amuser: saluez les gens que vous connaissez sur le parcours, encouragez les gens en difficulté, surtout les enfants, profitez des animations... voilà de quoi rendre l’effort moins dur.
 
