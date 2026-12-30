@@ -182,8 +182,7 @@ Pour ne pas changer, on aborde cette dernière étape par une longue montée. Il
 
 Passé ce dernier col, la Degollada Ancha, on entre dans le Barranco de los Vicentes. 8 km qu’ils disaient. Le chemin suit le lit de la rivière (sèche) avec une légère pente descendante, mais réellement il n’y a pas de chemin, juste une trace, des pierres grosses et rondes qui font que courir est risqué pour la santé des chevilles. On suit une successions de virages qui se ressemblent les uns les autres, rien ne permet de dire qu’on a avancé ou pas, tout est pareil: la végétation, les pierres, le ciel… à l’horizon on ne voit pas les lumières de la ville à l’arrivée, ou voit juste des parois rocheuses, toujours les mêmes.
 
-{{< figure src="./images/vicentes.jpg" alt="Barranco de los Vicentes. Ce type de pierres couvre le chemin durant 8 longs kilomerdes." caption="Barranco de los Vicentes. Ce type de pierres couvre le chemin durant 8 longs kilomerdes.
-" class="blog-figure" >}}
+{{< figure src="./images/vicentes.jpg" alt="Barranco de los Vicentes. Ce type de pierres couvre le chemin durant 8 longs kilomerdes." caption="Barranco de los Vicentes. Ce type de pierres couvre le chemin durant 8 longs kilomerdes." class="blog-figure" >}}
 
 Malgré tout le moral va bien: je sais que j’arriverai, mais ça m’ennuie de prendre plein de retard dans cette zone. J’ai envie d’insulter les organisateurs, pour leur expliquer que ça, ça n’a rien à voir avec le trail: c’est un chemin pourri qui ne sert à rien et qui n’a aucune valeur, juste bon pour eux pour ajouter des kilomètres pour faire joli. J’imagine déjà des tweets que je publierai une fois rentré à la maison.
 
