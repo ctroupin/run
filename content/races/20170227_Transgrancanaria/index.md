@@ -22,6 +22,8 @@ La préparation a été vraiment bonne, pour ne pas dire optimale: alternance de
 
 Évidemment en utilisant le mot “victoire”, le but n’est pas de dire que tout est déjà gagné. Le plus gros reste à faire: arriver à la ligne d’arrivée. Quelle que soit la préparation, il faut savoir accepter qu’un moment ou à un autre, il y aura un passage difficile, mentalement et/ou physiquement. Le jour où je peux me permettre de faire plus de 100 bornes en mode “plaisir” n’est pas encore arrivé.
 
+{{< myiframe "./leaflet/tgc2017.html" >}}
+
 Les derniers jours avant la course ont été particuliers: un légère gêne à une cheville a fait que j’ai préféré ne pas sortir durant 5-6 jours. Ça fait longtemps que je ne m’étais plus abstenu à un repos prolongé de ce genre. Mais ne rien faire tout en étant aussi proche de la course n’était pas vraiment un plaisir. Le doute tentait de s’installer, beaucoup de questions du genre “pourquoi?”, “comment?” ont fusé dans mon esprit. Comme s’il fallait accepter la réalité de la course. Un conflit entre la préparation physique et mentale d’un côté, et d’un autre les kilomètres, le dénivelé, la course nocturne, la multitude de coureurs, l’ennui. Le dimanche avant la course je suis tombé sur 2 coureurs qui s’entraînaient aussi. On a discuté de la course (qu’ils n’allaient pas faire) et ça faisait du bien.
 
 Courir une longue distance, c’est parfois une manière de voir les choses différemment. Par exemple la Transvulcania, 73 km: une fois arrivé au Refugio del Pilar, après déjà plus de 2000 m de D⁺, il reste plus d’un marathon. Pas vraiment encourageant. Solution: fonctionner par morceau, entre les ravitaillements le plus souvent: “plus que 5 km avant le prochain ravitaillement. Combien de km au total? Sais pas, on verra plus tard”.
