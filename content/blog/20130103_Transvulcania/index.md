@@ -12,6 +12,5 @@ After spending a few days in La Palma island, the westernmost of the Canary Arch
 This year the objective will be to do better than 3 years ago. To train better to enjoy more the race. And that’s what I’m looking for when I run: to have a good time. Once you are in the rhythm, the legs are moving alone, without control, and you can feel free for a few hours.
 
 More news about the training and the race later!
-Caldera de Taburiende
 
-Caldera de Taburiente, viewed from Llanos del Jable viewpoint.
+__Note:__ the photo shows the _Caldera de Taburiente_, viewed from _Llanos del Jable_ viewpoint.
