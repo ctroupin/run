@@ -2,9 +2,9 @@
 title: "Crossing Gran Canaria..."
 racedate: 2017-02-27T08:00:00
 publishdate: 2017-02-28
-distance: 
-elevation: 
-racetime: ""
+distance: 125
+elevation: 6810
+racetime: "24:29:48"
 location: "Gran Canaria"
 tags: ["Trail", "Transgrancanaria"]
 comments: false
@@ -46,7 +46,7 @@ Commençons par la fin. Contrairement aux pros je ne peux pas remercier mes spon
 
 Les derniers jours avant la course n’ont pas été des plus agréables. Pas vraiment du stress, plutôt une envie que ça commence, une envie de pouvoir en découdre, une envie de donner des réponses à toutes les questions: comment ça va se passer entre tel et tel point? Comment passera la nuit? Fera-t-il beau? Y aura-t-il des biscuits [Tirma](https://www.tirma.com/) aux ravitaillements?
 
-Vendredi soir donc j’ai préparé mon déguisement de coureur, le dossard, le sac à dos Décathon, les buffs et puis c’est à peu près tout. Pas de bâtons, pas de gels, pas de crasses, juste de l’eau et des fruits secs comme aliments. On arrive donc au Puerto de Agaete, partie nord ouest de l’île, un endroit qui vaut la peine d’être visité, surtout pour y manger du poisson et admirer la vue vers le Roque Faneque (photo), mentionné comme étant l’une des falaises les plus hautes du monde, avec presque 1000 m d’altitude. Petite précision avant de continuer: je n’ai pris aucune photo durant la course, les illustrations proviennent d’autres excursions ou bien de galeries de photographes présent pendant la course.
+Vendredi soir donc j’ai préparé mon déguisement de coureur, le dossard, le sac à dos Décathon, les buffs et puis c’est à peu près tout. Pas de bâtons, pas de gels, pas de crasses, juste de l’eau et des fruits secs comme aliments. On arrive donc au Puerto de Agaete, partie nord ouest de l’île, un endroit qui vaut la peine d’être visité, surtout pour y manger du poisson et admirer la vue vers le _Roque Faneque_ (photo), mentionné comme étant l’une des falaises les plus hautes du monde, avec presque 1000 m d’altitude. Petite précision avant de continuer: je n’ai pris aucune photo durant la course, les illustrations proviennent d’autres excursions ou bien de galeries de photographes présent pendant la course.
 
 {{< figure src="./images/char5404.jpg" alt="Le Faneque depuis Puerto de Agaete." caption="Le Faneque depuis Puerto de Agaete." class="blog-figure" >}}
 
@@ -54,32 +54,21 @@ Vendredi soir donc j’ai préparé mon déguisement de coureur, le dossard, le 
 
 Tous ceux qui ont déjà participé à ce type de course savant que l’ambiance y est assez particulière: de la musique, un speaker qui crie, des gens qui applaudissent, des coureurs qui se bousculent pour gagner 1 mètre alors qu’il en reste 125000. Pas de stress, on aura le temps de dépasser si besoin. Un étude montrait que le taux d’acide lactique dans une course dépendait fortement de l’intensité de l’effort lors des 30 premières minutes, ce qui s’est traduit pour moi par un départ très calme, sans dépassements ou accélérations inutiles, juste profiter du _flow_.
 
-{{< figure src="./images/img_0695.jpg" alt="." caption="." class="blog-figure" >}}
-
-tamadaba2
-
-Montée vers le Pinar de Tamadaba.
-
 ## 1. Montée à Tamadaba
 
-On commence fort avec une montée vers le Pinar de Tamadaba, une zone boisée à plus de 1000 m d’altitude, et accessoirement un de nos endroits favoris pour les couchers de soleil. en particulier l’endroit qu’on appelle ici El Fin del Mundo.
+On commence fort avec une montée vers le Pinar de Tamadaba, une zone boisée à plus de 1000 m d’altitude, et accessoirement un de nos endroits favoris pour les couchers de soleil. en particulier l’endroit qu’on appelle ici _El Fin del Mundo_.
 
-{{< figure src="./images/img_0695.jpg" alt="." caption="." class="blog-figure" >}}
+{{< figure src="./images/tamadaba2.jpg" alt="Montée vers le Pinar de Tamadaba." caption="Montée vers le Pinar de Tamadaba." class="blog-figure" >}}
 
-tamadaba1IMG_2985
-1. Descente à Tirma
+## 2. Descente à Tirma
 
 Après un ravitaillement de 3 secondes pour prendre une orange, on continue la route vers le Roque Faneque. Après une première partie de descente rapide et facile, les choses se compliquent lorsqu’on bifurque à gauche juste avant d’arrivé au dit Faneque. Là nous attend une descente en zig-zag très technique surtout de nuit, heureusement la reconnaissance du parcours a été une bonne idée. A ce moment là j’ai une pensée pour les coureurs qui ne sont pas de Gran Canaria, car ils ne voient rien de ces paysages qui sont devant nos yeux. Si on était passé de jour, tout le monde serait en train de se prendre en selfie avec la mer en toile de fond.
 
-{{< figure src="./images/img_0695.jpg" alt="." caption="." class="blog-figure" >}}
-
-tirma
-
-Descente vers Tirma.
+{{< figure src="./images/tirma.jpg" alt="Descente vers Tirma." caption="Descente vers Tirma." class="blog-figure" >}}
 
 On passe quelques ruisseaux, des passages avec cordes qui créent des bouchons, bouchons que l’on évite avec une petite descente sur le cul, à l’ancienne, puis de nouveau une montée vers la Finca de Tirma, où nous attend le 2° ravitaillement. Très chouette ambiance de fête là-bas, assez surprenant au milieu de la nuit qui se faisait de plus en plus froide.
 
-## 3. Tirma – Artena
+## 3. Tirma – Artenara
 
 Sur papier une partie délicate si on considère les 15 km qui séparent les 2 points. Là aussi la reconnaissance du parcours a contribué à rendre les montées plus abordables. Peu à peu avec l’altitude le froid s’installe et le coupe-vent de chez Décathlon (14.99 €) devient nécessaire. Après le vent, c’est le brouillard qui s’installe, avec une visibilité à quelques mètres à peine, un peu comme quand on conduit avec les gros phares et que le brouillard reflète tout la lumière.
 
