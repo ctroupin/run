@@ -72,7 +72,7 @@ On passe quelques ruisseaux, des passages avec cordes qui créent des bouchons, 
 
 Sur papier une partie délicate si on considère les 15 km qui séparent les 2 points. Là aussi la reconnaissance du parcours a contribué à rendre les montées plus abordables. Peu à peu avec l’altitude le froid s’installe et le coupe-vent de chez Décathlon (14.99 €) devient nécessaire. Après le vent, c’est le brouillard qui s’installe, avec une visibilité à quelques mètres à peine, un peu comme quand on conduit avec les gros phares et que le brouillard reflète tout la lumière.
 
-{{< figure src="./images/GCAN7084.jpg" alt="Monument - Mirador de Miguel de Unamuno. Écrivain, poète, philosophe. Un type bien en somme." caption="Monument – Mirador de Miguel de Unamuno. Écrivain, poète, philosophe. Un type bien en somme." class="blog-figure" >}}
+{{< figure src="./images/gcan7084.jpg" alt="Monument - Mirador de Miguel de Unamuno. Écrivain, poète, philosophe." caption="Monument – Mirador de Miguel de Unamuno. Écrivain, poète, philosophe. Un type bien en somme." class="blog-figure" >}}
 
 Au loin quelques lumières du village d’Artenara, rapidement il ne reste plus que quelques kilomètres de chemins couverts d’eau. Le ravitaillement d’Artenara est ce qu’on pourrait appeler un piège: les bénévoles nous invitent sympathiquement à entrer et prendre une boisson chaude. A l’intérieur, une trentaine de coureurs assis sur des chaises, il faut chaud, il y a du café, des biscuits, on oublie le froid des dernières minutes. Et puis il faut sortie, et c’est le choque thermique. Pendant 2 secondes je me dis: merde, ça va pas aller! 15 minutes avec les doigts blancs, puis finalement ok, c’est reparti, mais ça ne m’étonnerait pas qu’il y ait eu des abandons à ce moment-là, parce que pendant ces quelques secondes j’ai eu une drôle de sensation.
 
@@ -92,7 +92,7 @@ Et aussi, gros soulagement: le jour se lève, la nuit la plus difficile que j’
 
 En sortant de Fontanales, on se heurte rapidement à un bouchon: les coureurs de la 83 km. Heureusement une coureuse de la 125 km m’invite à la suivre et force le passage parmi les gens qui fort aimablement comprennent la situation quand on crie “125!”.
 
-{{< figure src="./images/Vallesec.jpg" alt="Nuages typiques sur Valleseco, qui se situe souvent à l’altitude de la couche d’inversion thermique." caption="Nuages typiques sur Valleseco, qui se situe souvent à l’altitude de la couche d’inversion thermique." class="blog-figure" >}}
+{{< figure src="./images/vallesec.jpg" alt="Nuages typiques sur Valleseco, qui se situe souvent à l’altitude de la couche d’inversion thermique." caption="Nuages typiques sur Valleseco, qui se situe souvent à l’altitude de la couche d’inversion thermique." class="blog-figure" >}}
 
 7.5 km à parcourir, presqu’un jeu d’enfant. _Valleseco_, 1000 mètres d’altitude, c’est un peu mon point de chute à Gran Canaria. J'en connais tous les chemins, les sommets, les raccourcis, encore mieux que le Sart-Tilman. Juste une sale montée à Valsendero, mais que j’ai fait tellement souvent qu’elle me paraissait cool. Le ravitaillent de Valleseco se fait rapidement, pas besoin de surcharger, car le suivant n’est pas trop loin. Le fait de pouvoir voir des têtes connues fait aussi du bien.
 
@@ -102,7 +102,7 @@ En sortant de Fontanales, on se heurte rapidement à un bouchon: les coureurs de
 
 Un chemin classique qui relie les 2 villages, presque tout en descente, il faut juste forcer un peu pour bien courir. Les km passent vite et me voici devant la Basilique de _Nuestra Señora del Pino_, patronne de l’île de Gran Canaria et point de convergence d’un pélerinage depuis toute l’île en septembre.
 
-{{< figure src="./images/teror2.jpg" alt="." caption="." class="blog-figure" >}}
+{{< figure src="./images/teror2.jpg" alt="Basilique de Nuestra Señora del Pino." caption="Basilique de Nuestra Señora del Pino." class="blog-figure" >}}
 
 On approche de la mi-course, ce qui peut être vue comme une bonne ou une mauvaise nouvelle, selon l’état de forme.
 
@@ -136,7 +136,7 @@ De nouveau plus de 1000 de D+ à manger, cette fois-ci sous le soleil. Je me ret
 
 A l’approche du Nublo, les coureurs de font prendre en photo. On doit juste faire un petit aller-retour vers le Rocher, et c’est assez marrant de voir les sourires sur les visages de ceux qui redescendent. Encore une grosse descente puis une montée et nous voilà aux _Llanos Garañón_, une sorte de camping au milieu des sapins, au centre de l’île.
 
-{{< figure src="./images/vueltanbublo4209" alt="Le Roque Nublo dans toute sa splendeur." caption="Le Roque Nublo dans toute sa splendeur." class="blog-figure" >}}
+{{< figure src="./images/vueltanbublo4209.jpg" alt="Le Roque Nublo dans toute sa splendeur." caption="Le Roque Nublo dans toute sa splendeur." class="blog-figure" >}}
 
 
 ## 10. Garañón – Tunte
@@ -163,7 +163,7 @@ Je sens que les km s’accumulent et relancer en descente est délicat. Je tombe
 
 Avant dernier ravitaillement: le barrage de Ayagaures. On ne voit rien de toute façon. L’Association de Voisin nous invite à une paella faite maison. Délicieuse. Je rediscute un peu avec le suisse, puis avec un bénévole qui me demande ce que je pense de la course. “Bien mais un peu chère” lui dis-je, avant de me rendre compte qu’il faisait partie de l’organisation. Il était totalement d’accord. Le gars est sympa donc on continue la discussion, parce que de toute façon 10′ de plus ou de moins ça ne changera rien à mon cas.  Si j’étais dans les 20 premiers je ne dirais pas la même chose.
 
-{{< figure src="./images/ayagaures" alt="Emplacement du ravitaillement de Ayagaures." caption="Emplacement du ravitaillement de Ayagaures." class="blog-figure" >}}
+{{< figure src="./images/ayagaures.jpg" alt="Emplacement du ravitaillement de Ayagaures." caption="Emplacement du ravitaillement de Ayagaures." class="blog-figure" >}}
 
 Pour ne pas changer, on aborde cette dernière étape par une longue montée. Il suffit de voir les lampes blanches et rouges pour voir le dénivelé qu’il reste. 470 m mètre selon la page de la course. Je me permet d’ouvrir une nouvelle section pour détailler ce passage.
 
