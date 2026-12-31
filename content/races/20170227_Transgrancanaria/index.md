@@ -10,7 +10,7 @@ tags: ["Trail", "Transgrancanaria"]
 comments: false
 ---
 
-## The beginning…
+## The beginning...
 
 Tout a commencé il y a environ 10 ans, à _las Canteras_. J’étais avec l’ami Gustavo en train de prendre un café. On regardait les vagues se retourner et les gens passer, parfois l’inverse, c’était fin d’aprem, début mars 2007 ou 2008. Puis on a commencé à voir des gars en train de courir avec un sac à dos bizarre. On ne savait pas qui ce qu’ils faisaient mais on les a quand même encouragés. Ça avait l’air de leur faire plaisir. Je ne me doutais pas que c’était des participants d’une édition de la [Transgrancanaria](https://transgrancanaria.net), course de montagne qui à cette époque du moins, parcourait l’île du sud vers le nord.
 
@@ -171,7 +171,7 @@ Pour ne pas changer, on aborde cette dernière étape par une longue montée. Il
 
 ## 13. Barranco de los Vicentes: passage dans la 4° dimension
 
-Passé ce dernier col, la Degollada Ancha, on entre dans le Barranco de los Vicentes. 8 km qu’ils disaient. Le chemin suit le lit de la rivière (sèche) avec une légère pente descendante, mais réellement il n’y a pas de chemin, juste une trace, des pierres grosses et rondes qui font que courir est risqué pour la santé des chevilles. On suit une successions de virages qui se ressemblent les uns les autres, rien ne permet de dire qu’on a avancé ou pas, tout est pareil: la végétation, les pierres, le ciel… à l’horizon on ne voit pas les lumières de la ville à l’arrivée, ou voit juste des parois rocheuses, toujours les mêmes.
+Passé ce dernier col, la Degollada Ancha, on entre dans le Barranco de los Vicentes. 8 km qu’ils disaient. Le chemin suit le lit de la rivière (sèche) avec une légère pente descendante, mais réellement il n’y a pas de chemin, juste une trace, des pierres grosses et rondes qui font que courir est risqué pour la santé des chevilles. On suit une successions de virages qui se ressemblent les uns les autres, rien ne permet de dire qu’on a avancé ou pas, tout est pareil: la végétation, les pierres, le ciel... à l’horizon on ne voit pas les lumières de la ville à l’arrivée, ou voit juste des parois rocheuses, toujours les mêmes.
 
 {{< figure src="./images/vicentes.jpg" alt="Barranco de los Vicentes. Ce type de pierres couvre le chemin durant 8 longs kilomerdes." caption="Barranco de los Vicentes. Ce type de pierres couvre le chemin durant 8 longs kilomerdes." class="blog-figure" >}}
 
